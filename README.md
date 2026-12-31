@@ -43,6 +43,9 @@ Team Collaboration
 
 All group members use this board to coordinate their responsibilities, assign tasks, update progress, identify problems, and monitor project milestones. Each task should include a clear description, responsible team member, relevant user story ID and acceptance criteria.
 
+## Contributors
+- **Tamjid** ([@Tamzzz570](https://github.com/Tamzzz570)) — UI design, Trello board, diagrams, and documentation
+
 The board supports the Agile Scrum development process by helping the team organize Sprint activities, monitor ongoing work and maintain transparency throughout the project.
 
 Project Objective: To develop an organized and user-friendly waste management platform that improves waste collection efficiency, encourages responsible waste disposal, promotes recycling awareness and helps reduce environmental pollution in urban areas of Bangladesh.
